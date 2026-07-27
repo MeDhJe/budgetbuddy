@@ -1,0 +1,14 @@
+{
+  "name": "budgetbuddy-proxy",
+  "version": "1.0.0",
+  "description": "BudgetBuddy frontend with a local backend proxy for OpenRouter and Anthropic API requests.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --use-system-ca server.js",
+    "test": "node --use-system-ca --test test/server.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.4"
+  }
+}
