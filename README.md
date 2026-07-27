@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BudgetBuddy
 
 A local backend proxy server for BudgetBuddy frontend that handles API requests to OpenRouter and Anthropic APIs.
@@ -64,3 +65,6 @@ npm test
 ## License
 
 MIT
+=======
+# budgetbuddy
+>>>>>>> d617ff8c5a2e157cc298f9615d96d20c4efb6c9f
